@@ -1,3 +1,1 @@
-Just Enough Pickups
-
-Source code to be added
+Just Enough Pickups Mod for minecraft
